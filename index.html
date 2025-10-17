@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrusel 3D Suave</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="carousel-wrapper">
+        <div id="drag-container">
+            <div id="spin-container">
+                <img src="https://images.unsplash.com/photo-1701014159251-f86a81a6fe13?auto=format&fit=crop&q=80&w=363">
+                <img src="https://cdn.pixabay.com/photo/2022/06/27/03/09/planet-7286614_640.jpg">
+                <img src="https://cdn.pixabay.com/photo/2018/09/24/08/51/moon-3699369_640.jpg">
+                <img src="https://cdn.pixabay.com/photo/2017/02/02/05/49/earth-2032075_1280.jpg">
+                <img src="https://images.unsplash.com/photo-1712609934576-083090663a8f?auto=format&fit=crop&q=60&w=500">
+                <img src="https://images.unsplash.com/photo-1755167611440-3812d81aa757?auto=format&fit=crop&q=60&w=500">
+                <img src="https://images.unsplash.com/photo-1541873676-a18131494184?auto=format&fit=crop&q=60&w=500">
+                <img src="https://images.unsplash.com/photo-1717229046427-7a9c89e6c59f?auto=format&fit=crop&q=60&w=500">
+            </div>
+            <div id="ground"></div>
+        </div>
+    </div>
+
+    <div id="controls">
+        <button class="control-btn" id="playBtn"><span id="playIcon">⏸</span></button>
+        <div class="speed-control">
+            <button class="speed-btn" id="speedDown">−</button>
+            <span id="speed-display">1x</span>
+            <button class="speed-btn" id="speedUp">+</button>
+        </div>
+        <button class="control-btn" id="reverseBtn"><span>⇄</span></button>
+        <button class="control-btn" id="resetBtn"><span>↻</span></button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
